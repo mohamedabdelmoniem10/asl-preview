@@ -5,7 +5,7 @@
   --ground: #F1ECE4; --surface: #E8E1D5; --ink: #1B3A2D; --deep: #12281F;
   --muted: #5C6A62; --brass: #B59B6A; --brass-text: #86703F;
   --line: rgba(27, 58, 45, .16); --line-on-green: rgba(241, 236, 228, .18);
-  --display: 'Markazi Text', 'IBM Plex Sans Arabic', serif;
+  --display: 'Alexandria', 'IBM Plex Sans Arabic', sans-serif;
   --body: 'IBM Plex Sans Arabic', system-ui, sans-serif;
   --pad: clamp(72px, 10vw, 136px); --gut: clamp(20px, 4vw, 48px);
   --ease: cubic-bezier(.2, .7, .2, 1);
@@ -30,9 +30,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- type ---------- */
 h1, h2, h3, .display { font-family: var(--display); font-weight: 600; line-height: 1.3; letter-spacing: 0; text-wrap: balance; }
-h1 { font-size: clamp(3.4rem, 9vw, 7.25rem); font-weight: 700; line-height: 1.15; }
-h2 { font-size: clamp(2.5rem, 5.2vw, 4.25rem); }
-h3 { font-size: clamp(1.6rem, 2.4vw, 2.05rem); line-height: 1.2; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 4.6rem); font-weight: 600; line-height: 1.3; }
+h2 { font-size: clamp(1.75rem, 3.3vw, 2.75rem); line-height: 1.4; }
+h3 { font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.45; }
 .lead { font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.9; max-width: 34em; }
 .muted { color: var(--muted); }
 .mt { margin-top: 18px; }
@@ -108,7 +108,7 @@ h3 { font-size: clamp(1.6rem, 2.4vw, 2.05rem); line-height: 1.2; }
 
 /* inner-page hero */
 .phero { background: var(--deep); color: var(--ground); padding-block: clamp(150px, 20vw, 220px) clamp(56px, 8vw, 96px); position: relative; overflow: hidden; }
-.phero h1 { font-size: clamp(3rem, 7vw, 5.5rem); margin-bottom: 20px; max-width: 12em; }
+.phero h1 { font-size: clamp(2.1rem, 4.6vw, 3.7rem); margin-bottom: 20px; max-width: 12em; }
 .phero .lead { color: rgba(241, 236, 228, .86); }
 .phero::after { content: ""; position: absolute; inset-inline-end: -40px; bottom: -40px; width: 300px; height: 300px; opacity: .07; color: var(--brass);
   background: linear-gradient(currentColor, currentColor) 0 0 / 46% 46% no-repeat, linear-gradient(currentColor, currentColor) 100% 0 / 46% 46% no-repeat, linear-gradient(currentColor, currentColor) 0 100% / 46% 46% no-repeat, linear-gradient(currentColor, currentColor) 100% 100% / 46% 46% no-repeat; }
@@ -246,7 +246,7 @@ a:hover > .door .frame img, .door:hover .frame img { transform: scale(1.045); }
 
 /* prose (privacy / terms) */
 .prose { max-width: 46em; }
-.prose h2 { font-size: clamp(1.9rem, 3vw, 2.4rem); margin: 48px 0 12px; }
+.prose h2 { font-size: clamp(1.4rem, 2vw, 1.7rem); margin: 48px 0 12px; }
 .prose p, .prose li { color: var(--muted); margin-bottom: 12px; }
 .prose ul { list-style: none; }
 .prose li { display: flex; gap: 12px; }
@@ -303,10 +303,13 @@ a:hover > .door .frame img, .door:hover .frame img { transform: scale(1.045); }
   .nav-open .menu-btn .i-list { display: none; } .nav-open .menu-btn .i-x { display: block; }
   .nav-open body { overflow: hidden; }
   .brand img { height: 40px; }
-  .hero-img { inset: 0 0 auto; height: 400px; }
+  .hero-img { inset: 0 0 auto; height: 350px; }
   .hero-img img { object-position: 10% 50%; }
-  .hero::before { inset: 0 0 auto; height: 401px; background: linear-gradient(to top, #1B3A2D 0%, rgba(27, 58, 45, .9) 22%, rgba(27, 58, 45, 0) 62%, rgba(18, 40, 31, .6) 100%); }
-  .hero-body { padding-top: 320px; }
+  .hero::before { inset: 0 0 auto; height: 351px; background: linear-gradient(to top, #1B3A2D 0%, rgba(27, 58, 45, .9) 22%, rgba(27, 58, 45, 0) 62%, rgba(18, 40, 31, .6) 100%); }
+  .hero-body { padding-top: 272px; }
+  .hero .eyebrow { margin-bottom: 12px; }
+  .hero h1 { margin-bottom: 14px; }
+  .hero .lead { margin-bottom: 24px; line-height: 1.75; }
   .hero-facts { grid-template-columns: 1fr; }
   .hero-facts li { padding: 14px 0; }
   .hero-facts li + li { border-inline-start: 0; padding-inline-start: 0; border-top: 1px solid var(--line-on-green); }
@@ -330,3 +333,8 @@ a:hover > .door .frame img, .door:hover .frame img { transform: scale(1.045); }
   .bar a:last-child { background: var(--brass); color: var(--deep); }
   .bar svg { width: 22px; height: 22px; }
 }
+
+/* Alexandria runs wider and taller than the old display face */
+.meaning .word { font-size: clamp(5.5rem, 11vw, 8.5rem); line-height: 1.5; margin: 0; }
+.dlist a { font-size: clamp(1.35rem, 2.1vw, 1.8rem); }
+.dlist a span { font-size: .95rem; }
